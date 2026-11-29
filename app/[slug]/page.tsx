@@ -15,7 +15,22 @@ export async function generateMetadata({
 }: PageProps<"/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const app = findApp(slug);
-  return app ? { title: app.name, description: app.description } : {};
+  if (!app) {
+    return {};
+  }
+  const image = `/og/${app.slug}.png`;
+  return {
+    title: app.name,
+    description: app.description,
+    alternates: { canonical: `/${app.slug}/` },
+    openGraph: {
+      title: app.name,
+      description: app.description,
+      url: `/${app.slug}/`,
+      images: [{ url: image, width: 1200, height: 630 }],
+    },
+    twitter: { card: "summary_large_image", images: [image] },
+  };
 }
 
 export default async function AppPage({ params }: PageProps<"/[slug]">) {
@@ -27,6 +42,14 @@ export default async function AppPage({ params }: PageProps<"/[slug]">) {
 
   return (
     <>
+      <Image
+        className="header-image"
+        src={`/apps/${app.slug}/header.png`}
+        alt={`${app.name} – ${app.tagline}`}
+        width={1600}
+        height={500}
+        priority
+      />
       <section className="hero">
         <Image
           className="app-icon"
