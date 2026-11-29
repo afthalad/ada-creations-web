@@ -1,0 +1,32 @@
+export type Section = {
+  heading: string;
+  paragraphs: string[];
+};
+
+export type Screenshot = {
+  file: string;
+  description: string;
+};
+
+export type Question = {
+  question: string;
+  answer: string;
+};
+
+export type App = {
+  slug: string;
+  name: string;
+  tagline: string;
+  summary: string;
+  description: string;
+  icon: string;
+  features: string[];
+  screenshots: Screenshot[];
+  playStoreUrl?: string;
+  appStoreUrl?: string;
+  notes: string;
+  questions: Question[];
+  privacyDate: string;
+  privacyIntro: string;
+  privacySections: Section[];
+};
