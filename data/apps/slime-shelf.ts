@@ -48,7 +48,7 @@ export const slimeShelf: App = {
       answer: "Yes. Use the sound button in the app, or lower the device volume.",
     },
   ],
-  privacyDate: "[date you publish]",
+  privacyDate: "4 December 2026",
   privacyIntro:
     'Slime Shelf ("the app") is a slime toy game, made by Ada Creations ("we"). This policy explains what information the app handles. We wrote it for players and for parents and guardians.',
   privacySections: [

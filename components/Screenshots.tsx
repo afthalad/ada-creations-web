@@ -3,7 +3,7 @@ import type { App } from "@/data/apps/types";
 
 export default function Screenshots({ app }: { app: App }) {
   return (
-    <div className="shots">
+    <div className="shots" aria-label={`${app.name} screenshots`}>
       {app.screenshots.map((shot) => (
         <Image
           key={shot.file}
@@ -11,6 +11,7 @@ export default function Screenshots({ app }: { app: App }) {
           alt={shot.description}
           width={393}
           height={700}
+          sizes="(max-width: 600px) 230px, 290px"
         />
       ))}
     </div>

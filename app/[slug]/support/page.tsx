@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { apps, findApp } from "@/data/apps";
 import { site } from "@/lib/site";
+import Link from "next/link";
 
 export function generateStaticParams() {
   return apps.map((app) => ({ slug: app.slug }));
@@ -25,20 +26,15 @@ export default async function SupportPage({
   }
 
   return (
-    <article className="card">
-      <h1>{app.name} Support</h1>
-      <p>We are happy to help. Write to us and we will reply as soon as we can.</p>
-      <p>
-        <strong>Email:</strong>{" "}
-        <a href={`mailto:${site.supportEmail}`}>{site.supportEmail}</a>
-      </p>
+    <article className="document-page support-page">
+      <Link className="back-link" href={`/${app.slug}/`}>← Back to {app.name}</Link>
+      <span className="eyebrow">{app.name.toUpperCase()} / SUPPORT</span>
+      <h1>How can we help<span className="heading-period">?</span></h1>
+      <p className="document-intro">Need a hand with {app.name}? Send us an email and tell us what happened.</p>
+      <a className="support-email" href={`mailto:${site.supportEmail}?subject=${encodeURIComponent(`${app.name} support`)}`}><span>EMAIL SUPPORT</span><strong>{site.supportEmail}</strong><span aria-hidden="true">↗</span></a>
       <h2>Common questions</h2>
       {app.questions.map((item) => (
-        <p key={item.question}>
-          <strong>{item.question}</strong>
-          <br />
-          {item.answer}
-        </p>
+        <section className="faq-item" key={item.question}><h3>{item.question}</h3><p>{item.answer}</p></section>
       ))}
     </article>
   );

@@ -4,6 +4,15 @@
 <loc>http://localhost:3000/</loc>
 </url>
 <url>
+<loc>http://localhost:3000/serendip-pos/</loc>
+</url>
+<url>
+<loc>http://localhost:3000/serendip-pos/privacy/</loc>
+</url>
+<url>
+<loc>http://localhost:3000/serendip-pos/support/</loc>
+</url>
+<url>
 <loc>http://localhost:3000/slime-shelf/</loc>
 </url>
 <url>

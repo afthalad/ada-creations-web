@@ -18,7 +18,7 @@ export async function generateMetadata({
   if (!app) {
     return {};
   }
-  const image = `/og/${app.slug}.png`;
+  const image = app.heroImage ?? `/og/${app.slug}.png`;
   return {
     title: app.name,
     description: app.description,
@@ -27,7 +27,7 @@ export async function generateMetadata({
       title: app.name,
       description: app.description,
       url: `/${app.slug}/`,
-      images: [{ url: image, width: 1200, height: 630 }],
+      images: [{ url: image, width: app.heroImage ? 1800 : 1200, height: app.heroImage ? 771 : 630 }],
     },
     twitter: { card: "summary_large_image", images: [image] },
   };
@@ -42,51 +42,18 @@ export default async function AppPage({ params }: PageProps<"/[slug]">) {
 
   return (
     <>
-      <Image
-        className="header-image"
-        src={`/apps/${app.slug}/header.png`}
-        alt={`${app.name} – ${app.tagline}`}
-        width={1600}
-        height={500}
-        priority
-      />
-      <section className="hero">
-        <Image
-          className="app-icon"
-          src={app.icon}
-          alt={`${app.name} icon`}
-          width={128}
-          height={128}
-          priority
-        />
-        <h1>{app.name}</h1>
-        <p>{app.summary}</p>
-        <StoreButtons app={app} />
+      <section className={`app-hero ${app.theme === "ink" ? "app-hero-ink" : "app-hero-playful"}`}>
+        <div className="app-hero-copy"><Link className="back-link" href="/#apps">← All apps</Link><span className="eyebrow">{app.eyebrow ?? "A LITTLE JOY, ANYTIME"}</span><Image className="app-icon" src={app.icon} alt={`${app.name} icon`} width={86} height={86} priority /><h1>{app.name}<span className="heading-period">.</span></h1><p className="app-tagline">{app.tagline}</p><p className="app-summary">{app.summary}</p><StoreButtons app={app} /><div className="hero-links"><Link href={`/${app.slug}/privacy/`}>Privacy policy ↗</Link><Link href={`/${app.slug}/support/`}>Get support ↗</Link></div></div>
+        <div className="app-hero-image"><Image src={app.heroImage ?? `/apps/${app.slug}/header.png`} alt={`${app.name} artwork`} width={1600} height={900} priority /></div>
       </section>
-
-      <Screenshots app={app} />
-
-      <section className="card">
-        <h2>What you can do</h2>
-        <ul className="features">
+      <section className="page-section"><div className="section-heading"><div><span className="eyebrow">A CLOSER LOOK</span><h2>Inside the app<span className="heading-period">.</span></h2></div><p>A look at how {app.name} works.</p></div><Screenshots app={app} /></section>
+      <section className="page-section features-section"><div><span className="eyebrow">THE DETAILS</span><h2>Made to make<br />things easier<span className="heading-period">.</span></h2></div><ul className="features">
           {app.features.map((feature) => (
             <li key={feature}>{feature}</li>
           ))}
         </ul>
       </section>
-
-      <section className="card spaced">
-        <h2>Good to know</h2>
-        <p>
-          {app.notes} Read the{" "}
-          <Link href={`/${app.slug}/privacy/`}>privacy policy</Link> for
-          details.
-        </p>
-        <p>
-          Need help or have an idea? Visit the{" "}
-          <Link href={`/${app.slug}/support/`}>support page</Link>.
-        </p>
-      </section>
+      <section className="info-band"><div><span className="eyebrow">GOOD TO KNOW</span><h2>Everything in one place.</h2><p>{app.notes}</p></div><div className="info-actions"><Link href={`/${app.slug}/privacy/`}>Read privacy policy <span>↗</span></Link><Link href={`/${app.slug}/support/`}>Visit support <span>↗</span></Link></div></section>
     </>
   );
 }

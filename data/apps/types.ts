@@ -20,6 +20,9 @@ export type App = {
   summary: string;
   description: string;
   icon: string;
+  theme?: "ink" | "playful";
+  eyebrow?: string;
+  heroImage?: string;
   features: string[];
   screenshots: Screenshot[];
   playStoreUrl?: string;
