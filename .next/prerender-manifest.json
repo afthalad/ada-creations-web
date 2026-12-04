@@ -5,7 +5,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 9322,
+      "htmlSize": 17513,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -62,7 +62,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 10605,
+      "htmlSize": 13426,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -118,6 +118,90 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/serendip-pos": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 21223,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/[slug]",
+      "dataRoute": "/serendip-pos.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/serendip-pos/privacy": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 18264,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/[slug]/privacy",
+      "dataRoute": "/serendip-pos/privacy.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/serendip-pos/support": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 16109,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/[slug]/support",
+      "dataRoute": "/serendip-pos/support.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/sitemap.xml": {
       "initialHeaders": {
         "cache-control": "public, max-age=0, must-revalidate",
@@ -154,7 +238,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 15449,
+      "htmlSize": 20391,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -182,7 +266,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 16926,
+      "htmlSize": 20310,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -210,7 +294,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 11722,
+      "htmlSize": 15617,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -332,8 +416,8 @@
   },
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "af14963e0a021042bc41cc57b3876bdd",
-    "previewModeSigningKey": "39131ab4777adf335cdab34df81cec944db6213f274cce754759efb28178acb6",
-    "previewModeEncryptionKey": "94cd6bdbead7bffaee7f590aae4b101215cbda151d2c2bfcde214c576c6b8115"
+    "previewModeId": "5c8dee92783c252c33e31eb79bf3a793",
+    "previewModeSigningKey": "08fd33bcb99e06047d7b8b1df9d8acf6ba76f7ce1e441c042bcc7edf6344a9b2",
+    "previewModeEncryptionKey": "a3c05a9c2228a1e689ee4beb4b8872e9f4826510c20ee5fbbdf03983cf3fb588"
   }
 }

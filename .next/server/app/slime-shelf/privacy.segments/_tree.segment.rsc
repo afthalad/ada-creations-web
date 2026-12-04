@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/1676b26kulaaz.css","style"]
+:HL["/_next/static/chunks/0t5m6i78hdzy6.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"privacy","h":96,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"slug","t":"d","k":"slime-shelf","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"0iNdZIK2ylzQc6v-wH607","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"vJLoRmlyCEU7SR5GlkTDK","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
