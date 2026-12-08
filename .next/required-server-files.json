@@ -106,7 +106,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "/Users/ahmatafthal/games/ada-creations-web",
+    "outputFileTracingRoot": "/Users/ahmatafthal/my projects/games/ada-creations-web",
     "enablePrerenderSourceMaps": true,
     "cacheComponents": false,
     "cacheLife": {
@@ -336,12 +336,12 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.ts",
     "turbopack": {
-      "root": "/Users/ahmatafthal/games/ada-creations-web"
+      "root": "/Users/ahmatafthal/my projects/games/ada-creations-web"
     },
-    "repoRoot": "/Users/ahmatafthal/games/ada-creations-web",
+    "repoRoot": "/Users/ahmatafthal/my projects/games/ada-creations-web",
     "distDirRoot": ".next"
   },
-  "appDir": "/Users/ahmatafthal/games/ada-creations-web",
+  "appDir": "/Users/ahmatafthal/my projects/games/ada-creations-web",
   "relativeAppDir": "",
   "files": [
     ".next/package.json",

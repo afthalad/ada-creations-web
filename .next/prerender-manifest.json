@@ -5,7 +5,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 17513,
+      "htmlSize": 19241,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -62,7 +62,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 13426,
+      "htmlSize": 13856,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -77,6 +77,90 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/_not-found",
       "dataRoute": "/_not-found.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/mila": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 21177,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/[slug]",
+      "dataRoute": "/mila.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/mila/privacy": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 18549,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/[slug]/privacy",
+      "dataRoute": "/mila/privacy.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/mila/support": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 16800,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/[slug]/support",
+      "dataRoute": "/mila/support.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -122,7 +206,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 21223,
+      "htmlSize": 21653,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -150,7 +234,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18264,
+      "htmlSize": 18694,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -178,7 +262,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 16109,
+      "htmlSize": 16539,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -238,7 +322,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 20391,
+      "htmlSize": 20821,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -266,7 +350,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 20310,
+      "htmlSize": 20740,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -294,7 +378,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 15617,
+      "htmlSize": 16047,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -416,8 +500,8 @@
   },
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "5c8dee92783c252c33e31eb79bf3a793",
-    "previewModeSigningKey": "08fd33bcb99e06047d7b8b1df9d8acf6ba76f7ce1e441c042bcc7edf6344a9b2",
-    "previewModeEncryptionKey": "a3c05a9c2228a1e689ee4beb4b8872e9f4826510c20ee5fbbdf03983cf3fb588"
+    "previewModeId": "26f776112fef2cd49072d64a362ea8f8",
+    "previewModeSigningKey": "01caac5c6a173a6d41277e7436b78ce99d9a65d94145634e199cea6f02311582",
+    "previewModeEncryptionKey": "aab0314af9c293e9d94900209f0dffa2b7a5fa0c5b72cb270e46a7d4bc09e994"
   }
 }
