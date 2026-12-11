@@ -32,4 +32,7 @@ export type App = {
   privacyDate: string;
   privacyIntro: string;
   privacySections: Section[];
+  termsDate?: string;
+  termsIntro?: string;
+  termsSections?: Section[];
 };

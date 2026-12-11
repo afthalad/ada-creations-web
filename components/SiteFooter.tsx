@@ -9,7 +9,7 @@ export default function SiteFooter() {
       <nav aria-label="Footer navigation">
         <Link href="/">Home</Link>
         {apps.map((app) => (
-          <span className="footer-app-links" key={app.slug}><Link href={`/${app.slug}/`}>{app.name}</Link><Link href={`/${app.slug}/privacy/`}>Privacy</Link><Link href={`/${app.slug}/support/`}>Support</Link></span>
+          <span className="footer-app-links" key={app.slug}><Link href={`/${app.slug}/`}>{app.name}</Link><Link href={`/${app.slug}/privacy/`}>Privacy</Link>{app.termsSections ? <Link href={`/${app.slug}/terms/`}>Terms</Link> : null}<Link href={`/${app.slug}/support/`}>Support</Link></span>
         ))}
       </nav>
       <p className="copyright">&copy; {new Date().getFullYear()} {site.name}. Made with care.</p>

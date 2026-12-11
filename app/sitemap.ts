@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       `/${app.slug}/`,
       `/${app.slug}/privacy/`,
       `/${app.slug}/support/`,
+      ...(app.termsSections ? [`/${app.slug}/terms/`] : []),
     ]),
   ];
   return pages.map((path) => ({ url: `${site.url}${path}` }));
