@@ -48,8 +48,8 @@ export default async function AppPage({ params }: PageProps<"/[slug]">) {
       </section>
       <section className="page-section"><div className="section-heading"><div><span className="eyebrow">A CLOSER LOOK</span><h2>Inside the app<span className="heading-period">.</span></h2></div><p>A look at how {app.name} works.</p></div><Screenshots app={app} /></section>
       <section className="page-section features-section"><div><span className="eyebrow">THE DETAILS</span><h2>Made to make<br />things easier<span className="heading-period">.</span></h2></div><ul className="features">
-          {app.features.map((feature) => (
-            <li key={feature}>{feature}</li>
+          {app.features.map((feature, i) => (
+            <li key={feature}><span className="feature-num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span><span>{feature}</span></li>
           ))}
         </ul>
       </section>

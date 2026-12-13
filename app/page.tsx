@@ -1,6 +1,7 @@
 import AppCard from "@/components/AppCard";
 import { apps } from "@/data/apps";
 import { site } from "@/lib/site";
+import Image from "next/image";
 import Link from "next/link";
 
 export default function HomePage() {
@@ -16,8 +17,12 @@ export default function HomePage() {
         <div className="hero-art" aria-hidden="true">
           <div className="art-orbit orbit-one" /><div className="art-orbit orbit-two" />
           <span className="art-star star-one">✳</span><span className="art-star star-two">✳</span>
-          <span className="art-tile tile-one">S<span className="tile-caption">SERENDIP POS</span></span>
-          <span className="art-tile tile-two">✴<span className="tile-caption">SLIME SHELF</span></span>
+          {apps.map((app, i) => (
+            <span className={`art-tile art-tile-${i + 1}`} key={app.slug}>
+              <Image src={app.icon} alt="" width={132} height={132} />
+              <span className="tile-caption">{app.name.toUpperCase()}</span>
+            </span>
+          ))}
         </div>
       </section>
       <section className="directory" id="apps">
