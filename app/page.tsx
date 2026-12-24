@@ -1,5 +1,5 @@
 import AppCard from "@/components/AppCard";
-import { apps } from "@/data/apps";
+import { listedApps } from "@/data/apps";
 import { site } from "@/lib/site";
 import Image from "next/image";
 import Link from "next/link";
@@ -17,7 +17,7 @@ export default function HomePage() {
         <div className="hero-art" aria-hidden="true">
           <div className="art-orbit orbit-one" /><div className="art-orbit orbit-two" />
           <span className="art-star star-one">✳</span><span className="art-star star-two">✳</span>
-          {apps.map((app, i) => (
+          {listedApps.map((app, i) => (
             <span className={`art-tile art-tile-${i + 1}`} key={app.slug}>
               <Image src={app.icon} alt="" width={132} height={132} />
               <span className="tile-caption">{app.name.toUpperCase()}</span>
@@ -28,7 +28,7 @@ export default function HomePage() {
       <section className="directory" id="apps">
         <div className="section-heading"><div><span className="eyebrow">THE COLLECTION</span><h2>Our apps<span className="heading-period">.</span></h2></div><p>Find the right app, get help, and see how your information is handled.</p></div>
         <div className="apps-grid">
-          {apps.map((app) => (
+          {listedApps.map((app) => (
             <AppCard key={app.slug} app={app} />
           ))}
         </div>

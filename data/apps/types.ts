@@ -36,3 +36,8 @@ export type App = {
   termsIntro?: string;
   termsSections?: Section[];
 };
+
+export type AppListing = Pick<App, "slug" | "name" | "tagline" | "icon" | "theme" | "termsSections"> & {
+  cardLabel?: string;
+  cardWord?: string;
+};
